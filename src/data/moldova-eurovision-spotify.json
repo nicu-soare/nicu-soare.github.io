@@ -8,12 +8,13 @@
       "year": 2010,
       "song": "Run Away",
       "artist": "Sunstroke Project, Olia Tira",
-      "plays": 165309771,
-      "previousPlays": 129836544,
-      "newPlays": 35473227,
+      "plays": 55103257,
+      "playsAsOf": null,
+      "previousPlays": 43278848,
+      "newPlays": 11824409,
       "growthPercent": 27.3,
       "recentDays": 144,
-      "recentPlaysPerDay": 246342,
+      "recentPlaysPerDay": 82114,
       "recentPeriod": "2026-06-09 - 2026-10-31",
       "recentSource": "snapshot",
       "versionCount": 3,
@@ -27,11 +28,11 @@
         },
         {
           "date": "2026-06-09",
-          "total": 129836544
+          "total": 43278848
         },
         {
           "date": "2026-10-31",
-          "total": 165309771
+          "total": 55103257
         }
       ],
       "versions": [
@@ -69,12 +70,13 @@
       "year": 2017,
       "song": "Hey Mamma",
       "artist": "Sunstroke Project",
-      "plays": 125890815,
-      "previousPlays": 124649239,
-      "newPlays": 1241576,
+      "plays": 42290957,
+      "playsAsOf": null,
+      "previousPlays": 41877345,
+      "newPlays": 413612,
       "growthPercent": 1.0,
       "recentDays": 144,
-      "recentPlaysPerDay": 8622,
+      "recentPlaysPerDay": 2872,
       "recentPeriod": "2026-06-09 - 2026-10-31",
       "recentSource": "snapshot",
       "versionCount": 5,
@@ -88,11 +90,11 @@
         },
         {
           "date": "2026-06-09",
-          "total": 124649239
+          "total": 41877345
         },
         {
           "date": "2026-10-31",
-          "total": 125890815
+          "total": 42290957
         }
       ],
       "versions": [
@@ -145,195 +147,11 @@
     },
     {
       "rank": 3,
-      "year": 2022,
-      "song": "Trenuletul",
-      "artist": "Zdob si Zdub, Fratii Advahov",
-      "plays": 56178783,
-      "previousPlays": 40958928,
-      "newPlays": 15219855,
-      "growthPercent": 37.2,
-      "recentDays": 144,
-      "recentPlaysPerDay": 105693,
-      "recentPeriod": "2026-06-09 - 2026-10-31",
-      "recentSource": "snapshot",
-      "versionCount": 9,
-      "topTrackId": "2bLUrsnsmsQOfJiDputksn",
-      "topTrackName": "Trenulețul",
-      "spotifyUrl": "https://open.spotify.com/track/2bLUrsnsmsQOfJiDputksn",
-      "history": [
-        {
-          "date": "2026-06-06",
-          "total": 14074556
-        },
-        {
-          "date": "2026-06-09",
-          "total": 40958928
-        },
-        {
-          "date": "2026-10-31",
-          "total": 56178783
-        }
-      ],
-      "versions": [
-        {
-          "trackId": "2bLUrsnsmsQOfJiDputksn",
-          "trackName": "Trenulețul",
-          "artists": "Zdob si Zdub, Fratii Advahov",
-          "albumName": "Best Eurovision Rock Songs",
-          "plays": 13381043,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/2bLUrsnsmsQOfJiDputksn"
-        },
-        {
-          "trackId": "3XZeOVnLVDcawOji3ZFMbX",
-          "trackName": "Trenulețul",
-          "artists": "Zdob si Zdub, Fratii Advahov",
-          "albumName": "La mulți ani, România!",
-          "plays": 13381043,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/3XZeOVnLVDcawOji3ZFMbX"
-        },
-        {
-          "trackId": "47O0ZSOZR5xOyWxJaN1qvV",
-          "trackName": "Trenulețul",
-          "artists": "Zdob si Zdub, Fratii Advahov",
-          "albumName": "Top Trending Romania - Vara 2022",
-          "plays": 13381043,
-          "source": "search",
-          "spotifyUrl": "https://open.spotify.com/track/47O0ZSOZR5xOyWxJaN1qvV"
-        },
-        {
-          "trackId": "63idiVcxkGB3hgH6n3qKqM",
-          "trackName": "Trenulețul (cu Frații Advahov)",
-          "artists": "Zdob si Zdub, Fratii Advahov",
-          "albumName": "Trenulețul",
-          "plays": 13381043,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/63idiVcxkGB3hgH6n3qKqM"
-        },
-        {
-          "trackId": "0IcFeQZD19y54GGhUeCQD7",
-          "trackName": "Trenulețul (cu Frații Advahov) - Eurovision 2022",
-          "artists": "Zdob si Zdub, Fratii Advahov",
-          "albumName": "Trenulețul (cu Frații Advahov) [Eurovision 2022]",
-          "plays": 791760,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/0IcFeQZD19y54GGhUeCQD7"
-        },
-        {
-          "trackId": "5pggdsj20kyjPLPJfRjGqB",
-          "trackName": "Trenulețul - Eurovision 2022",
-          "artists": "Zdob si Zdub, Fratii Advahov",
-          "albumName": "Eurovision Hits & Classics",
-          "plays": 791760,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/5pggdsj20kyjPLPJfRjGqB"
-        },
-        {
-          "trackId": "48lNwcphY6WYfjOCYgQll4",
-          "trackName": "Trenulețul - Eurovision 2022",
-          "artists": "Zdob si Zdub, Fratii Advahov",
-          "albumName": "Rock românesc - Best Of 2022",
-          "plays": 791760,
-          "source": "search",
-          "spotifyUrl": "https://open.spotify.com/track/48lNwcphY6WYfjOCYgQll4"
-        },
-        {
-          "trackId": "7HebJsuwpl4qTDnKCb9cTs",
-          "trackName": "Trenulețul - Eurovision 2022 - Moldova / Karaoke Version",
-          "artists": "Zdob si Zdub, Fratii Advahov",
-          "albumName": "Eurovision Song Contest Turin 2022 (Karaoke Version)",
-          "plays": 273056,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/7HebJsuwpl4qTDnKCb9cTs"
-        },
-        {
-          "trackId": "4CX0wWpCSPxWAgB81AGcm2",
-          "trackName": "Trenuletul",
-          "artists": "Andra, Orchestra Fraților Advahov, Zdob si Zdub",
-          "albumName": "TRADIȚIONAL 2 @ Wembley Arena (Concert Extraordinar de Folclor la Londra)",
-          "plays": 6275,
-          "source": "search",
-          "spotifyUrl": "https://open.spotify.com/track/4CX0wWpCSPxWAgB81AGcm2"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "year": 2021,
-      "song": "Sugar",
-      "artist": "Natalia Gordienko",
-      "plays": 31065097,
-      "previousPlays": 30640895,
-      "newPlays": 424202,
-      "growthPercent": 1.4,
-      "recentDays": 144,
-      "recentPlaysPerDay": 2946,
-      "recentPeriod": "2026-06-09 - 2026-10-31",
-      "recentSource": "snapshot",
-      "versionCount": 4,
-      "topTrackId": "4ajjeZhSAVz2Zp9rf9OTIL",
-      "topTrackName": "Sugar",
-      "spotifyUrl": "https://open.spotify.com/track/4ajjeZhSAVz2Zp9rf9OTIL",
-      "history": [
-        {
-          "date": "2026-06-06",
-          "total": 10257477
-        },
-        {
-          "date": "2026-06-09",
-          "total": 30640895
-        },
-        {
-          "date": "2026-10-31",
-          "total": 31065097
-        }
-      ],
-      "versions": [
-        {
-          "trackId": "4ajjeZhSAVz2Zp9rf9OTIL",
-          "trackName": "Sugar",
-          "artists": "Natalia Gordienko",
-          "albumName": "Sugar",
-          "plays": 10330669,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/4ajjeZhSAVz2Zp9rf9OTIL"
-        },
-        {
-          "trackId": "1AK0F0u4Zk3j7Qmf3yExr3",
-          "trackName": "Sugar",
-          "artists": "Natalia Gordienko",
-          "albumName": "Eurovision Song Contest 2022",
-          "plays": 10330669,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/1AK0F0u4Zk3j7Qmf3yExr3"
-        },
-        {
-          "trackId": "4Ts31UcTlZ5Eo5nxEwpMIp",
-          "trackName": "Sugar",
-          "artists": "Natalia Gordienko",
-          "albumName": "Eurovision Hits & Classics",
-          "plays": 10330669,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/4Ts31UcTlZ5Eo5nxEwpMIp"
-        },
-        {
-          "trackId": "3U4HuZ6JNVw92fH1PolLh9",
-          "trackName": "Sugar - Eurovision 2021 - Moldova / Karaoke Version",
-          "artists": "Natalia Gordienko",
-          "albumName": "Eurovision Song Contest Rotterdam 2021 (Karaoke Version)",
-          "plays": 73090,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/3U4HuZ6JNVw92fH1PolLh9"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "year": 2023,
       "song": "Soarele si Luna",
       "artist": "Pasha Parfeni",
       "plays": 15783110,
+      "playsAsOf": null,
       "previousPlays": 15433892,
       "newPlays": 349218,
       "growthPercent": 2.3,
@@ -381,11 +199,12 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "year": 2026,
       "song": "Viva, Moldova!",
       "artist": "Satoshi",
       "plays": 14611086,
+      "playsAsOf": null,
       "previousPlays": 9829999,
       "newPlays": 4781087,
       "growthPercent": 48.6,
@@ -473,16 +292,204 @@
       ]
     },
     {
+      "rank": 5,
+      "year": 2022,
+      "song": "Trenuletul",
+      "artist": "Zdob si Zdub, Fratii Advahov",
+      "plays": 14452134,
+      "playsAsOf": null,
+      "previousPlays": 14084128,
+      "newPlays": 368006,
+      "growthPercent": 2.6,
+      "recentDays": 144,
+      "recentPlaysPerDay": 2556,
+      "recentPeriod": "2026-06-09 - 2026-10-31",
+      "recentSource": "snapshot",
+      "versionCount": 9,
+      "topTrackId": "2bLUrsnsmsQOfJiDputksn",
+      "topTrackName": "Trenulețul",
+      "spotifyUrl": "https://open.spotify.com/track/2bLUrsnsmsQOfJiDputksn",
+      "history": [
+        {
+          "date": "2026-06-06",
+          "total": 14074556
+        },
+        {
+          "date": "2026-06-09",
+          "total": 14084128
+        },
+        {
+          "date": "2026-10-31",
+          "total": 14452134
+        }
+      ],
+      "versions": [
+        {
+          "trackId": "2bLUrsnsmsQOfJiDputksn",
+          "trackName": "Trenulețul",
+          "artists": "Zdob si Zdub, Fratii Advahov",
+          "albumName": "Best Eurovision Rock Songs",
+          "plays": 13381043,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/2bLUrsnsmsQOfJiDputksn"
+        },
+        {
+          "trackId": "3XZeOVnLVDcawOji3ZFMbX",
+          "trackName": "Trenulețul",
+          "artists": "Zdob si Zdub, Fratii Advahov",
+          "albumName": "La mulți ani, România!",
+          "plays": 13381043,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/3XZeOVnLVDcawOji3ZFMbX"
+        },
+        {
+          "trackId": "47O0ZSOZR5xOyWxJaN1qvV",
+          "trackName": "Trenulețul",
+          "artists": "Zdob si Zdub, Fratii Advahov",
+          "albumName": "Top Trending Romania - Vara 2022",
+          "plays": 13381043,
+          "source": "search",
+          "spotifyUrl": "https://open.spotify.com/track/47O0ZSOZR5xOyWxJaN1qvV"
+        },
+        {
+          "trackId": "63idiVcxkGB3hgH6n3qKqM",
+          "trackName": "Trenulețul (cu Frații Advahov)",
+          "artists": "Zdob si Zdub, Fratii Advahov",
+          "albumName": "Trenulețul",
+          "plays": 13381043,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/63idiVcxkGB3hgH6n3qKqM"
+        },
+        {
+          "trackId": "0IcFeQZD19y54GGhUeCQD7",
+          "trackName": "Trenulețul (cu Frații Advahov) - Eurovision 2022",
+          "artists": "Zdob si Zdub, Fratii Advahov",
+          "albumName": "Trenulețul (cu Frații Advahov) [Eurovision 2022]",
+          "plays": 791760,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/0IcFeQZD19y54GGhUeCQD7"
+        },
+        {
+          "trackId": "5pggdsj20kyjPLPJfRjGqB",
+          "trackName": "Trenulețul - Eurovision 2022",
+          "artists": "Zdob si Zdub, Fratii Advahov",
+          "albumName": "Eurovision Hits & Classics",
+          "plays": 791760,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/5pggdsj20kyjPLPJfRjGqB"
+        },
+        {
+          "trackId": "48lNwcphY6WYfjOCYgQll4",
+          "trackName": "Trenulețul - Eurovision 2022",
+          "artists": "Zdob si Zdub, Fratii Advahov",
+          "albumName": "Rock românesc - Best Of 2022",
+          "plays": 791760,
+          "source": "search",
+          "spotifyUrl": "https://open.spotify.com/track/48lNwcphY6WYfjOCYgQll4"
+        },
+        {
+          "trackId": "7HebJsuwpl4qTDnKCb9cTs",
+          "trackName": "Trenulețul - Eurovision 2022 - Moldova / Karaoke Version",
+          "artists": "Zdob si Zdub, Fratii Advahov",
+          "albumName": "Eurovision Song Contest Turin 2022 (Karaoke Version)",
+          "plays": 273056,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/7HebJsuwpl4qTDnKCb9cTs"
+        },
+        {
+          "trackId": "4CX0wWpCSPxWAgB81AGcm2",
+          "trackName": "Trenuletul",
+          "artists": "Andra, Orchestra Fraților Advahov, Zdob si Zdub",
+          "albumName": "TRADIȚIONAL 2 @ Wembley Arena (Concert Extraordinar de Folclor la Londra)",
+          "plays": 6275,
+          "source": "search",
+          "spotifyUrl": "https://open.spotify.com/track/4CX0wWpCSPxWAgB81AGcm2"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "year": 2021,
+      "song": "Sugar",
+      "artist": "Natalia Gordienko",
+      "plays": 10403759,
+      "playsAsOf": null,
+      "previousPlays": 10261823,
+      "newPlays": 141936,
+      "growthPercent": 1.4,
+      "recentDays": 144,
+      "recentPlaysPerDay": 986,
+      "recentPeriod": "2026-06-09 - 2026-10-31",
+      "recentSource": "snapshot",
+      "versionCount": 4,
+      "topTrackId": "4ajjeZhSAVz2Zp9rf9OTIL",
+      "topTrackName": "Sugar",
+      "spotifyUrl": "https://open.spotify.com/track/4ajjeZhSAVz2Zp9rf9OTIL",
+      "history": [
+        {
+          "date": "2026-06-06",
+          "total": 10257477
+        },
+        {
+          "date": "2026-06-09",
+          "total": 10261823
+        },
+        {
+          "date": "2026-10-31",
+          "total": 10403759
+        }
+      ],
+      "versions": [
+        {
+          "trackId": "4ajjeZhSAVz2Zp9rf9OTIL",
+          "trackName": "Sugar",
+          "artists": "Natalia Gordienko",
+          "albumName": "Sugar",
+          "plays": 10330669,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/4ajjeZhSAVz2Zp9rf9OTIL"
+        },
+        {
+          "trackId": "1AK0F0u4Zk3j7Qmf3yExr3",
+          "trackName": "Sugar",
+          "artists": "Natalia Gordienko",
+          "albumName": "Eurovision Song Contest 2022",
+          "plays": 10330669,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/1AK0F0u4Zk3j7Qmf3yExr3"
+        },
+        {
+          "trackId": "4Ts31UcTlZ5Eo5nxEwpMIp",
+          "trackName": "Sugar",
+          "artists": "Natalia Gordienko",
+          "albumName": "Eurovision Hits & Classics",
+          "plays": 10330669,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/4Ts31UcTlZ5Eo5nxEwpMIp"
+        },
+        {
+          "trackId": "3U4HuZ6JNVw92fH1PolLh9",
+          "trackName": "Sugar - Eurovision 2021 - Moldova / Karaoke Version",
+          "artists": "Natalia Gordienko",
+          "albumName": "Eurovision Song Contest Rotterdam 2021 (Karaoke Version)",
+          "plays": 73090,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/3U4HuZ6JNVw92fH1PolLh9"
+        }
+      ]
+    },
+    {
       "rank": 7,
       "year": 2018,
       "song": "My Lucky Day",
       "artist": "DoReDoS",
-      "plays": 10217452,
-      "previousPlays": 10062092,
-      "newPlays": 155360,
+      "plays": 5108726,
+      "playsAsOf": null,
+      "previousPlays": 5031046,
+      "newPlays": 77680,
       "growthPercent": 1.5,
       "recentDays": 144,
-      "recentPlaysPerDay": 1079,
+      "recentPlaysPerDay": 539,
       "recentPeriod": "2026-06-09 - 2026-10-31",
       "recentSource": "snapshot",
       "versionCount": 2,
@@ -496,11 +503,11 @@
         },
         {
           "date": "2026-06-09",
-          "total": 10062092
+          "total": 5031046
         },
         {
           "date": "2026-10-31",
-          "total": 10217452
+          "total": 5108726
         }
       ],
       "versions": [
@@ -530,6 +537,7 @@
       "song": "In the Middle",
       "artist": "Natalia Barbu",
       "plays": 3628250,
+      "playsAsOf": null,
       "previousPlays": 3556556,
       "newPlays": 71694,
       "growthPercent": 2.0,
@@ -605,193 +613,11 @@
     },
     {
       "rank": 9,
-      "year": 2015,
-      "song": "I Want Your Love",
-      "artist": "Eduard Romanyuta",
-      "plays": 3190618,
-      "previousPlays": 2303050,
-      "newPlays": 887568,
-      "growthPercent": 38.5,
-      "recentDays": 144,
-      "recentPlaysPerDay": 6164,
-      "recentPeriod": "2026-06-09 - 2026-10-31",
-      "recentSource": "snapshot",
-      "versionCount": 2,
-      "topTrackId": "6NcwcSoymgNM126a6WwbZX",
-      "topTrackName": "I Want Your Love",
-      "spotifyUrl": "https://open.spotify.com/track/6NcwcSoymgNM126a6WwbZX",
-      "history": [
-        {
-          "date": "2026-06-06",
-          "total": 1150904
-        },
-        {
-          "date": "2026-06-09",
-          "total": 2303050
-        },
-        {
-          "date": "2026-10-31",
-          "total": 3190618
-        }
-      ],
-      "versions": [
-        {
-          "trackId": "6NcwcSoymgNM126a6WwbZX",
-          "trackName": "I Want Your Love",
-          "artists": "Eduard Romanyuta",
-          "albumName": "I Want Your Love",
-          "plays": 1595309,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/6NcwcSoymgNM126a6WwbZX"
-        },
-        {
-          "trackId": "438rvMKzU8eMENdVxCI30n",
-          "trackName": "I want your love",
-          "artists": "Eduard Romanyuta",
-          "albumName": "I want your love",
-          "plays": 1595309,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/438rvMKzU8eMENdVxCI30n"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "year": 2016,
-      "song": "Falling Stars",
-      "artist": "Lidia Isac",
-      "plays": 3030104,
-      "previousPlays": 2999806,
-      "newPlays": 30298,
-      "growthPercent": 1.0,
-      "recentDays": 144,
-      "recentPlaysPerDay": 210,
-      "recentPeriod": "2026-06-09 - 2026-10-31",
-      "recentSource": "snapshot",
-      "versionCount": 2,
-      "topTrackId": "7gb3w8xWgszx40JIz0R0NN",
-      "topTrackName": "Falling Stars - Radio Edit",
-      "spotifyUrl": "https://open.spotify.com/track/7gb3w8xWgszx40JIz0R0NN",
-      "history": [
-        {
-          "date": "2026-06-06",
-          "total": 1499508
-        },
-        {
-          "date": "2026-06-09",
-          "total": 2999806
-        },
-        {
-          "date": "2026-10-31",
-          "total": 3030104
-        }
-      ],
-      "versions": [
-        {
-          "trackId": "7gb3w8xWgszx40JIz0R0NN",
-          "trackName": "Falling Stars - Radio Edit",
-          "artists": "Lidia Isac",
-          "albumName": "Falling Stars",
-          "plays": 1515052,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/7gb3w8xWgszx40JIz0R0NN"
-        },
-        {
-          "trackId": "10YxDfkTgUDAWPlRQkUpOi",
-          "trackName": "Falling Stars - Radio Edit",
-          "artists": "Lidia Isac",
-          "albumName": "Falling Stars (Radio Edit)",
-          "plays": 1515052,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/10YxDfkTgUDAWPlRQkUpOi"
-        }
-      ]
-    },
-    {
-      "rank": 11,
-      "year": 2005,
-      "song": "Boonika Bate Doba",
-      "artist": "Zdob si Zdub",
-      "plays": 2784036,
-      "previousPlays": 2622438,
-      "newPlays": 161598,
-      "growthPercent": 6.2,
-      "recentDays": 144,
-      "recentPlaysPerDay": 1122,
-      "recentPeriod": "2026-06-09 - 2026-10-31",
-      "recentSource": "snapshot",
-      "versionCount": 5,
-      "topTrackId": "4KIoPhF6nBKgLJ5NZFQne5",
-      "topTrackName": "Boonika Bate Doba",
-      "spotifyUrl": "https://open.spotify.com/track/4KIoPhF6nBKgLJ5NZFQne5",
-      "history": [
-        {
-          "date": "2026-06-06",
-          "total": 1403624
-        },
-        {
-          "date": "2026-06-09",
-          "total": 2622438
-        },
-        {
-          "date": "2026-10-31",
-          "total": 2784036
-        }
-      ],
-      "versions": [
-        {
-          "trackId": "4KIoPhF6nBKgLJ5NZFQne5",
-          "trackName": "Boonika Bate Doba",
-          "artists": "Zdob si Zdub",
-          "albumName": "Ethnomecanica",
-          "plays": 1291259,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/4KIoPhF6nBKgLJ5NZFQne5"
-        },
-        {
-          "trackId": "2yKuoDNAMSiagR8g1UGQsJ",
-          "trackName": "Boonika Bate Doba (Grandmana Beat The Drum-A)",
-          "artists": "Zdob si Zdub",
-          "albumName": "Boonika Bate Doba",
-          "plays": 1291259,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/2yKuoDNAMSiagR8g1UGQsJ"
-        },
-        {
-          "trackId": "4rqqHVbVuCJjiR6uyz9izw",
-          "trackName": "Boonika Bate Doba (Grandmana Beat The Drum-A)",
-          "artists": "Zdob si Zdub",
-          "albumName": "Boonika Bate Doba",
-          "plays": 140686,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/4rqqHVbVuCJjiR6uyz9izw"
-        },
-        {
-          "trackId": "6AhqzGZ491aW1iGori6s9z",
-          "trackName": "Boonika Bate Doba - Shantel DUB",
-          "artists": "Shantel, Zdob si Zdub",
-          "albumName": "Shantology // The Bucovina Club Years",
-          "plays": 52970,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/6AhqzGZ491aW1iGori6s9z"
-        },
-        {
-          "trackId": "6TTi61RUDw1YmNYch3L7Dz",
-          "trackName": "Boonika Bate Doba (Grandmana Beat The Drum-A)",
-          "artists": "Zdob si Zdub",
-          "albumName": "Boonika Bate Doba",
-          "plays": 7862,
-          "source": "search",
-          "spotifyUrl": "https://open.spotify.com/track/6TTi61RUDw1YmNYch3L7Dz"
-        }
-      ]
-    },
-    {
-      "rank": 12,
       "year": 2019,
       "song": "Stay",
       "artist": "Anna Odobescu",
       "plays": 1919800,
+      "playsAsOf": null,
       "previousPlays": 1903558,
       "newPlays": 16242,
       "growthPercent": 0.9,
@@ -866,11 +692,198 @@
       ]
     },
     {
+      "rank": 10,
+      "year": 2015,
+      "song": "I Want Your Love",
+      "artist": "Eduard Romanyuta",
+      "plays": 1595309,
+      "playsAsOf": null,
+      "previousPlays": 1151525,
+      "newPlays": 443784,
+      "growthPercent": 38.5,
+      "recentDays": 144,
+      "recentPlaysPerDay": 3082,
+      "recentPeriod": "2026-06-09 - 2026-10-31",
+      "recentSource": "snapshot",
+      "versionCount": 2,
+      "topTrackId": "6NcwcSoymgNM126a6WwbZX",
+      "topTrackName": "I Want Your Love",
+      "spotifyUrl": "https://open.spotify.com/track/6NcwcSoymgNM126a6WwbZX",
+      "history": [
+        {
+          "date": "2026-06-06",
+          "total": 1150904
+        },
+        {
+          "date": "2026-06-09",
+          "total": 1151525
+        },
+        {
+          "date": "2026-10-31",
+          "total": 1595309
+        }
+      ],
+      "versions": [
+        {
+          "trackId": "6NcwcSoymgNM126a6WwbZX",
+          "trackName": "I Want Your Love",
+          "artists": "Eduard Romanyuta",
+          "albumName": "I Want Your Love",
+          "plays": 1595309,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/6NcwcSoymgNM126a6WwbZX"
+        },
+        {
+          "trackId": "438rvMKzU8eMENdVxCI30n",
+          "trackName": "I want your love",
+          "artists": "Eduard Romanyuta",
+          "albumName": "I want your love",
+          "plays": 1595309,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/438rvMKzU8eMENdVxCI30n"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "year": 2016,
+      "song": "Falling Stars",
+      "artist": "Lidia Isac",
+      "plays": 1515052,
+      "playsAsOf": null,
+      "previousPlays": 1499903,
+      "newPlays": 15149,
+      "growthPercent": 1.0,
+      "recentDays": 144,
+      "recentPlaysPerDay": 105,
+      "recentPeriod": "2026-06-09 - 2026-10-31",
+      "recentSource": "snapshot",
+      "versionCount": 2,
+      "topTrackId": "7gb3w8xWgszx40JIz0R0NN",
+      "topTrackName": "Falling Stars - Radio Edit",
+      "spotifyUrl": "https://open.spotify.com/track/7gb3w8xWgszx40JIz0R0NN",
+      "history": [
+        {
+          "date": "2026-06-06",
+          "total": 1499508
+        },
+        {
+          "date": "2026-06-09",
+          "total": 1499903
+        },
+        {
+          "date": "2026-10-31",
+          "total": 1515052
+        }
+      ],
+      "versions": [
+        {
+          "trackId": "7gb3w8xWgszx40JIz0R0NN",
+          "trackName": "Falling Stars - Radio Edit",
+          "artists": "Lidia Isac",
+          "albumName": "Falling Stars",
+          "plays": 1515052,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/7gb3w8xWgszx40JIz0R0NN"
+        },
+        {
+          "trackId": "10YxDfkTgUDAWPlRQkUpOi",
+          "trackName": "Falling Stars - Radio Edit",
+          "artists": "Lidia Isac",
+          "albumName": "Falling Stars (Radio Edit)",
+          "plays": 1515052,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/10YxDfkTgUDAWPlRQkUpOi"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "year": 2005,
+      "song": "Boonika Bate Doba",
+      "artist": "Zdob si Zdub",
+      "plays": 1492777,
+      "playsAsOf": null,
+      "previousPlays": 1405471,
+      "newPlays": 87306,
+      "growthPercent": 6.2,
+      "recentDays": 144,
+      "recentPlaysPerDay": 606,
+      "recentPeriod": "2026-06-09 - 2026-10-31",
+      "recentSource": "snapshot",
+      "versionCount": 5,
+      "topTrackId": "4KIoPhF6nBKgLJ5NZFQne5",
+      "topTrackName": "Boonika Bate Doba",
+      "spotifyUrl": "https://open.spotify.com/track/4KIoPhF6nBKgLJ5NZFQne5",
+      "history": [
+        {
+          "date": "2026-06-06",
+          "total": 1403624
+        },
+        {
+          "date": "2026-06-09",
+          "total": 1405471
+        },
+        {
+          "date": "2026-10-31",
+          "total": 1492777
+        }
+      ],
+      "versions": [
+        {
+          "trackId": "4KIoPhF6nBKgLJ5NZFQne5",
+          "trackName": "Boonika Bate Doba",
+          "artists": "Zdob si Zdub",
+          "albumName": "Ethnomecanica",
+          "plays": 1291259,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/4KIoPhF6nBKgLJ5NZFQne5"
+        },
+        {
+          "trackId": "2yKuoDNAMSiagR8g1UGQsJ",
+          "trackName": "Boonika Bate Doba (Grandmana Beat The Drum-A)",
+          "artists": "Zdob si Zdub",
+          "albumName": "Boonika Bate Doba",
+          "plays": 1291259,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/2yKuoDNAMSiagR8g1UGQsJ"
+        },
+        {
+          "trackId": "4rqqHVbVuCJjiR6uyz9izw",
+          "trackName": "Boonika Bate Doba (Grandmana Beat The Drum-A)",
+          "artists": "Zdob si Zdub",
+          "albumName": "Boonika Bate Doba",
+          "plays": 140686,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/4rqqHVbVuCJjiR6uyz9izw"
+        },
+        {
+          "trackId": "6AhqzGZ491aW1iGori6s9z",
+          "trackName": "Boonika Bate Doba - Shantel DUB",
+          "artists": "Shantel, Zdob si Zdub",
+          "albumName": "Shantology // The Bucovina Club Years",
+          "plays": 52970,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/6AhqzGZ491aW1iGori6s9z"
+        },
+        {
+          "trackId": "6TTi61RUDw1YmNYch3L7Dz",
+          "trackName": "Boonika Bate Doba (Grandmana Beat The Drum-A)",
+          "artists": "Zdob si Zdub",
+          "albumName": "Boonika Bate Doba",
+          "plays": 7862,
+          "source": "search",
+          "spotifyUrl": "https://open.spotify.com/track/6TTi61RUDw1YmNYch3L7Dz"
+        }
+      ]
+    },
+    {
       "rank": 13,
       "year": 2020,
       "song": "Prison",
       "artist": "Natalia Gordienko",
       "plays": 1379999,
+      "playsAsOf": null,
       "previousPlays": 1350722,
       "newPlays": 29277,
       "growthPercent": 2.2,
@@ -923,6 +936,7 @@
       "song": "O Mie",
       "artist": "Aliona Moon",
       "plays": 1203656,
+      "playsAsOf": null,
       "previousPlays": 548453,
       "newPlays": 655203,
       "growthPercent": 119.5,
@@ -962,15 +976,60 @@
     },
     {
       "rank": 15,
+      "year": 2012,
+      "song": "Lautar",
+      "artist": "Pasha Parfeni",
+      "plays": 974631,
+      "playsAsOf": null,
+      "previousPlays": 957000,
+      "newPlays": 17631,
+      "growthPercent": 1.8,
+      "recentDays": 144,
+      "recentPlaysPerDay": 122,
+      "recentPeriod": "2026-06-09 - 2026-10-31",
+      "recentSource": "snapshot",
+      "versionCount": 1,
+      "topTrackId": "7cpOKiJAbRLvmMJdzckE3Y",
+      "topTrackName": "Lautar",
+      "spotifyUrl": "https://open.spotify.com/track/7cpOKiJAbRLvmMJdzckE3Y",
+      "history": [
+        {
+          "date": "2026-06-06",
+          "total": 956546
+        },
+        {
+          "date": "2026-06-09",
+          "total": 957000
+        },
+        {
+          "date": "2026-10-31",
+          "total": 974631
+        }
+      ],
+      "versions": [
+        {
+          "trackId": "7cpOKiJAbRLvmMJdzckE3Y",
+          "trackName": "Lautar",
+          "artists": "Pasha Parfeni",
+          "albumName": "Lautar",
+          "plays": 974631,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/7cpOKiJAbRLvmMJdzckE3Y"
+        }
+      ]
+    },
+    {
+      "rank": 16,
       "year": 2011,
       "song": "So Lucky",
       "artist": "Zdob si Zdub",
-      "plays": 1141739,
-      "previousPlays": 1112176,
-      "newPlays": 29563,
+      "plays": 576480,
+      "playsAsOf": null,
+      "previousPlays": 561537,
+      "newPlays": 14943,
       "growthPercent": 2.7,
       "recentDays": 144,
-      "recentPlaysPerDay": 205,
+      "recentPlaysPerDay": 104,
       "recentPeriod": "2026-06-09 - 2026-10-31",
       "recentSource": "snapshot",
       "versionCount": 4,
@@ -984,11 +1043,11 @@
         },
         {
           "date": "2026-06-09",
-          "total": 1112176
+          "total": 561537
         },
         {
           "date": "2026-10-31",
-          "total": 1141739
+          "total": 576480
         }
       ],
       "versions": [
@@ -1031,59 +1090,70 @@
       ]
     },
     {
-      "rank": 16,
-      "year": 2012,
-      "song": "Lautar",
-      "artist": "Pasha Parfeni",
-      "plays": 974631,
-      "previousPlays": 957000,
-      "newPlays": 17631,
-      "growthPercent": 1.8,
+      "rank": 17,
+      "year": 2014,
+      "song": "Wild Soul",
+      "artist": "Cristina Scarlat",
+      "plays": 472762,
+      "playsAsOf": "2026-06-09",
+      "previousPlays": 472762,
+      "newPlays": 0,
+      "growthPercent": 0.0,
       "recentDays": 144,
-      "recentPlaysPerDay": 122,
+      "recentPlaysPerDay": 0,
       "recentPeriod": "2026-06-09 - 2026-10-31",
       "recentSource": "snapshot",
-      "versionCount": 1,
-      "topTrackId": "7cpOKiJAbRLvmMJdzckE3Y",
-      "topTrackName": "Lautar",
-      "spotifyUrl": "https://open.spotify.com/track/7cpOKiJAbRLvmMJdzckE3Y",
+      "versionCount": 2,
+      "topTrackId": "0fOIWC8ujzgfggYYNOozbb",
+      "topTrackName": "Wild Soul",
+      "spotifyUrl": "https://open.spotify.com/track/0fOIWC8ujzgfggYYNOozbb",
       "history": [
         {
           "date": "2026-06-06",
-          "total": 956546
+          "total": 472762
         },
         {
           "date": "2026-06-09",
-          "total": 957000
+          "total": 472762
         },
         {
           "date": "2026-10-31",
-          "total": 974631
+          "total": 472762
         }
       ],
       "versions": [
         {
-          "trackId": "7cpOKiJAbRLvmMJdzckE3Y",
-          "trackName": "Lautar",
-          "artists": "Pasha Parfeni",
-          "albumName": "Lautar",
-          "plays": 974631,
+          "trackId": "0fOIWC8ujzgfggYYNOozbb",
+          "trackName": "Wild Soul",
+          "artists": "Cristina Scarlat",
+          "albumName": "Wild Soul",
+          "plays": 1931,
           "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/7cpOKiJAbRLvmMJdzckE3Y"
+          "spotifyUrl": "https://open.spotify.com/track/0fOIWC8ujzgfggYYNOozbb"
+        },
+        {
+          "trackId": "5jGzOHFqzgyhxdFWZRxRaR",
+          "trackName": "Wild Soul - Eurovision 2014 - Moldova",
+          "artists": "Cristina Scarlat",
+          "albumName": "Eurovision Song Contest 2014 Copenhagen",
+          "plays": 0,
+          "source": "playlist",
+          "spotifyUrl": "https://open.spotify.com/track/5jGzOHFqzgyhxdFWZRxRaR"
         }
       ]
     },
     {
-      "rank": 17,
+      "rank": 18,
       "year": 2006,
       "song": "Loca",
       "artist": "Arsenium, Natalia Gordienko, Connect-R",
-      "plays": 403129,
-      "previousPlays": 387271,
-      "newPlays": 15858,
+      "plays": 205669,
+      "playsAsOf": null,
+      "previousPlays": 197617,
+      "newPlays": 8052,
       "growthPercent": 4.1,
       "recentDays": 144,
-      "recentPlaysPerDay": 110,
+      "recentPlaysPerDay": 56,
       "recentPeriod": "2026-06-09 - 2026-10-31",
       "recentSource": "snapshot",
       "versionCount": 3,
@@ -1097,11 +1167,11 @@
         },
         {
           "date": "2026-06-09",
-          "total": 387271
+          "total": 197617
         },
         {
           "date": "2026-10-31",
-          "total": 403129
+          "total": 205669
         }
       ],
       "versions": [
@@ -1135,16 +1205,17 @@
       ]
     },
     {
-      "rank": 18,
+      "rank": 19,
       "year": 2007,
       "song": "Fight",
       "artist": "Natalia Barbu",
-      "plays": 265138,
+      "plays": 132569,
+      "playsAsOf": null,
       "previousPlays": 119898,
-      "newPlays": 145240,
-      "growthPercent": 121.1,
+      "newPlays": 12671,
+      "growthPercent": 10.6,
       "recentDays": 144,
-      "recentPlaysPerDay": 1009,
+      "recentPlaysPerDay": 88,
       "recentPeriod": "2026-06-09 - 2026-10-31",
       "recentSource": "snapshot",
       "versionCount": 2,
@@ -1162,7 +1233,7 @@
         },
         {
           "date": "2026-10-31",
-          "total": 265138
+          "total": 132569
         }
       ],
       "versions": [
@@ -1187,16 +1258,17 @@
       ]
     },
     {
-      "rank": 19,
+      "rank": 20,
       "year": 2009,
       "song": "Hora din Moldova",
       "artist": "Nelly Ciobanu",
-      "plays": 217766,
+      "plays": 108883,
+      "playsAsOf": null,
       "previousPlays": 61298,
-      "newPlays": 156468,
-      "growthPercent": 255.3,
+      "newPlays": 47585,
+      "growthPercent": 77.6,
       "recentDays": 144,
-      "recentPlaysPerDay": 1087,
+      "recentPlaysPerDay": 330,
       "recentPeriod": "2026-06-09 - 2026-10-31",
       "recentSource": "snapshot",
       "versionCount": 2,
@@ -1214,7 +1286,7 @@
         },
         {
           "date": "2026-10-31",
-          "total": 217766
+          "total": 108883
         }
       ],
       "versions": [
@@ -1239,68 +1311,17 @@
       ]
     },
     {
-      "rank": 20,
-      "year": 2014,
-      "song": "Wild Soul",
-      "artist": "Cristina Scarlat",
-      "plays": 1931,
-      "previousPlays": 472762,
-      "newPlays": -470831,
-      "growthPercent": -99.6,
-      "recentDays": 144,
-      "recentPlaysPerDay": -3270,
-      "recentPeriod": "2026-06-09 - 2026-10-31",
-      "recentSource": "snapshot",
-      "versionCount": 2,
-      "topTrackId": "0fOIWC8ujzgfggYYNOozbb",
-      "topTrackName": "Wild Soul",
-      "spotifyUrl": "https://open.spotify.com/track/0fOIWC8ujzgfggYYNOozbb",
-      "history": [
-        {
-          "date": "2026-06-06",
-          "total": 472762
-        },
-        {
-          "date": "2026-06-09",
-          "total": 472762
-        },
-        {
-          "date": "2026-10-31",
-          "total": 1931
-        }
-      ],
-      "versions": [
-        {
-          "trackId": "0fOIWC8ujzgfggYYNOozbb",
-          "trackName": "Wild Soul",
-          "artists": "Cristina Scarlat",
-          "albumName": "Wild Soul",
-          "plays": 1931,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/0fOIWC8ujzgfggYYNOozbb"
-        },
-        {
-          "trackId": "5jGzOHFqzgyhxdFWZRxRaR",
-          "trackName": "Wild Soul - Eurovision 2014 - Moldova",
-          "artists": "Cristina Scarlat",
-          "albumName": "Eurovision Song Contest 2014 Copenhagen",
-          "plays": 0,
-          "source": "playlist",
-          "spotifyUrl": "https://open.spotify.com/track/5jGzOHFqzgyhxdFWZRxRaR"
-        }
-      ]
-    },
-    {
       "rank": 21,
       "year": 2008,
       "song": "A Century of Love",
       "artist": "Geta Burlacu",
-      "plays": 0,
+      "plays": 7475,
+      "playsAsOf": "2026-06-09",
       "previousPlays": 7475,
-      "newPlays": -7475,
-      "growthPercent": -100.0,
+      "newPlays": 0,
+      "growthPercent": 0.0,
       "recentDays": 144,
-      "recentPlaysPerDay": -52,
+      "recentPlaysPerDay": 0,
       "recentPeriod": "2026-06-09 - 2026-10-31",
       "recentSource": "snapshot",
       "versionCount": 1,
@@ -1318,7 +1339,7 @@
         },
         {
           "date": "2026-10-31",
-          "total": 0
+          "total": 7475
         }
       ],
       "versions": [

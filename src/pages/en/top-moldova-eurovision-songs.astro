@@ -5,7 +5,6 @@ import Breadcrumb from "@/components/Breadcrumb.astro";
 import Main from "@/components/Main.astro";
 import Datetime from "@/components/Datetime.astro";
 import Footer from "@/components/Footer.astro";
-import VivaPaceCard from "@/components/VivaPaceCard.astro";
 import MoldovaSpotifyTable from "@/components/MoldovaSpotifyTable.astro";
 import data from "@/data/moldova-eurovision-spotify.json";
 import config from "@/config";
@@ -19,7 +18,10 @@ const pageTitle = isRomanian
 const pageDescription = isRomanian
   ? "Piesele Moldovei la Eurovision, ordonate după numărul de ascultări pe Spotify."
   : "Moldova's Eurovision songs, ordered by Spotify plays.";
-const vivaEntry = data.entries.find((entry) => entry.year === 2026 && entry.song === "Viva, Moldova!");
+const entryOf = (year: number) =>
+  data.entries.find(entry => entry.year === year)!;
+const millions = (year: number) => Math.round(entryOf(year).plays / 1_000_000);
+const vivaRank = entryOf(2026).rank;
 ---
 
 <Layout
@@ -34,10 +36,49 @@ const vivaEntry = data.entries.find((entry) => entry.year === 2026 && entry.song
   <Breadcrumb />
   <Main pageTitle={pageTitle} pageDesc={pageDescription} class="spotify-main">
     <div class="mb-6">
-      <Datetime pubDatetime={createdAt} modDatetime={data.generatedAt} size="lg" />
+      <Datetime
+        pubDatetime={createdAt}
+        modDatetime={data.generatedAt}
+        size="lg"
+      />
     </div>
 
-    {vivaEntry && <VivaPaceCard entry={vivaEntry} />}
+    <div class="story">
+      {
+        isRomanian ? (
+          <>
+            <p>
+              Cea mai ascultată piesă a Moldovei la Eurovision a terminat
+              concursul pe locul 22. „Run Away” a devenit celebră datorită
+              solo-ului de saxofon al lui Serghei Stepanov, din care internetul
+              a făcut meme-ul Epic Sax Guy. Are {millions(2010)} de milioane de
+              ascultări pe Spotify.
+            </p>
+            <p>
+              Cu „Hey Mamma”, aceeași trupă a luat în 2017 locul 3, cel mai bun
+              rezultat al Moldovei. Piesa are {millions(2017)} de milioane.
+              „Viva, Moldova!”, lansată abia în 2026, este deja pe locul{" "}
+              {vivaRank} în topul ascultărilor.
+            </p>
+          </>
+        ) : (
+          <>
+            <p>
+              Moldova's most played Eurovision song finished 22nd in the
+              contest. “Run Away” became famous for Sergey Stepanov's saxophone
+              solo, which the internet turned into the Epic Sax Guy meme. It has{" "}
+              {millions(2010)} million plays on Spotify.
+            </p>
+            <p>
+              With “Hey Mamma”, the same band came 3rd in 2017, Moldova's best
+              result. That song has {millions(2017)} million plays. “Viva,
+              Moldova!”, released only in 2026, is already number {vivaRank} by
+              plays.
+            </p>
+          </>
+        )
+      }
+    </div>
 
     <MoldovaSpotifyTable
       entries={data.entries}
@@ -46,6 +87,38 @@ const vivaEntry = data.entries.find((entry) => entry.year === 2026 && entry.song
       previousGeneratedAt={data.previousGeneratedAt}
       createdAt={createdAt}
     />
+
+    <div class="data-note">
+      {
+        isRomanian ? (
+          <>
+            <p>
+              Topul arată ce se ascultă pe Spotify, nu cât de populară a fost
+              piesa la vremea ei. Spotify a ajuns în Moldova abia în iulie 2020.
+            </p>
+            <p>
+              În 2020 concursul a fost anulat din cauza pandemiei, așa că
+              „Prison” nu a mai ajuns pe scenă. În 2025 Moldova s-a retras:
+              Teleradio-Moldova a invocat dificultăți economice, administrative
+              și artistice.
+            </p>
+          </>
+        ) : (
+          <>
+            <p>
+              The ranking shows what people play on Spotify, not how popular a
+              song was in its day. Spotify only reached Moldova in July 2020.
+            </p>
+            <p>
+              The 2020 contest was cancelled because of the pandemic, so
+              “Prison” never made it to the stage. In 2025 Moldova withdrew: the
+              broadcaster, Teleradio-Moldova, cited economic, administrative and
+              artistic challenges.
+            </p>
+          </>
+        )
+      }
+    </div>
   </Main>
   <Footer />
 </Layout>
@@ -55,8 +128,17 @@ const vivaEntry = data.entries.find((entry) => entry.year === 2026 && entry.song
     max-width: 84rem;
   }
 
+  .story {
+    display: grid;
+    gap: 1rem;
+    max-width: 44rem;
+    margin-bottom: 2rem;
+  }
+
   .data-note {
-    width: min(68rem, 100%);
+    display: grid;
+    gap: 0.6rem;
+    max-width: 44rem;
     margin-top: 1rem;
     color: var(--muted-foreground);
     font-size: 0.9rem;

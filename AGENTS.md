@@ -95,6 +95,9 @@ Rulează `npm run build` după modificări la conținut, pagini, layout sau conf
 
 - Pagina interactivă este `src/pages/top-moldova-eurovision-songs.astro`.
 - Datele vin din `src/data/moldova-eurovision-spotify.json`.
+- Titlurile cu diacritice și locul obținut la concurs sunt în `src/data/moldova-eurovision-results.ts`. La o participare nouă adaugă anul acolo, altfel build-ul eșuează.
+- Totalurile numără o singură dată înregistrările care apar pe mai multe albume cu același contor (`adjusted_play_count`). Dacă Spotify nu mai raportează o piesă, exportul păstrează ultimul total și completează `playsAsOf`.
+- Introducerea din pagină (în ambele limbi) ia cifrele din JSON, dar la o regenerare verifică dacă povestea încă se susține.
 - Sursa canonică este fluxul Spotify-first din `~/perso/projects/spotify_stats`.
 - Pentru o regenerare completă, folosește wrapper-ul:
 

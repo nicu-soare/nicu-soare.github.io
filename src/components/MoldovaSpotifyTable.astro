@@ -1,10 +1,14 @@
 ---
+import { results } from "@/data/moldova-eurovision-results";
+
 type Entry = {
   rank: number;
   year: number;
   song: string;
   artist: string;
   plays: number;
+  /** Set when Spotify no longer reports the count: the last day it was measured. */
+  playsAsOf: string | null;
   previousPlays: number | null;
   newPlays: number | null;
   growthPercent: number | null;
@@ -25,12 +29,38 @@ type Entry = {
   }>;
 };
 
-const { entries, pageTitle } = Astro.props as {
+const { entries: rawEntries, pageTitle } = Astro.props as {
   entries: Entry[];
   pageTitle: string;
 };
 const locale = Astro.currentLocale ?? "ro";
 const isRomanian = locale === "ro";
+
+// Albums that share a recording share its counter, so list each recording once.
+const entries = rawEntries.map(entry => {
+  const versions = entry.versions.filter(
+    (version, index, all) =>
+      version.plays === 0 ||
+      all.findIndex(other => other.plays === version.plays) === index
+  );
+  const result = results[entry.year];
+  if (!result) throw new Error(`Missing Eurovision result for ${entry.year}`);
+  return { ...entry, ...result, versions, versionCount: versions.length };
+});
+
+const formatPlace = (place: (typeof entries)[number]["place"]) => {
+  if (place === "semifinal") return isRomanian ? "semifinală" : "semi-final";
+  if (place === "cancelled") return isRomanian ? "anulat" : "cancelled";
+  return place;
+};
+const placeOrder = (place: (typeof entries)[number]["place"]) =>
+  place === "semifinal" ? 100 : place === "cancelled" ? 101 : place;
+const formatMonth = (value: string) =>
+  new Intl.DateTimeFormat(locale, {
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(value));
 
 const formatNumber = (value: number) =>
   new Intl.NumberFormat(locale).format(value);
@@ -38,31 +68,10 @@ const formatRecentRate = (value: number | null) =>
   value === null || value <= 0
     ? "—"
     : `+${formatNumber(value)}/${isRomanian ? "zi" : "day"}`;
-const years = entries.map(entry => entry.year);
-const minYear = Math.min(...years);
-const maxYear = Math.max(...years);
-const missingYears: number[] = [];
-for (let year = minYear; year <= maxYear; year += 1) {
-  if (!years.includes(year)) missingYears.push(year);
-}
 ---
 
 <section class="spotify-tool" aria-labelledby="moldova-spotify-heading">
   <div class="tool-header">
-    <p class="year-range">
-      {isRomanian ? "Ani incluși" : "Included years"}: {minYear}-{maxYear}
-      {
-        missingYears.length > 0 &&
-          (isRomanian
-            ? `, fără ${missingYears.join(", ")}`
-            : `, excluding ${missingYears.join(", ")}`)
-      }
-      {
-        isRomanian
-          ? " (anul când Moldova n-a participat)"
-          : " (years when Moldova did not participate)"
-      }
-    </p>
     <button
       type="button"
       class="fullscreen-toggle"
@@ -87,6 +96,7 @@ for (let year = minYear; year <= maxYear; year += 1) {
         <col class="col-song" />
         <col class="col-artist" />
         <col class="col-year" />
+        <col class="col-place" />
         <col class="col-plays" />
         <col class="col-recent" />
         <col class="col-versions" />
@@ -108,6 +118,11 @@ for (let year = minYear; year <= maxYear; year += 1) {
           <th
             ><button type="button" data-sort="year"
               >{isRomanian ? "An" : "Year"}</button
+            ></th
+          >
+          <th
+            ><button type="button" data-sort="place"
+              >{isRomanian ? "Loc concurs" : "Contest place"}</button
             ></th
           >
           <th
@@ -136,6 +151,7 @@ for (let year = minYear; year <= maxYear; year += 1) {
               data-song={entry.song.toLowerCase()}
               data-artist={entry.artist.toLowerCase()}
               data-year={entry.year}
+              data-place={placeOrder(entry.place)}
               data-plays={entry.plays}
               data-recent-plays-per-day={entry.recentPlaysPerDay ?? -1}
               data-version-count={entry.versionCount}
@@ -154,10 +170,21 @@ for (let year = minYear; year <= maxYear; year += 1) {
                 {entry.year}
               </td>
               <td
+                class="numeric"
+                data-label={isRomanian ? "Loc concurs" : "Contest place"}
+              >
+                {formatPlace(entry.place)}
+              </td>
+              <td
                 class="numeric strong"
                 data-label={isRomanian ? "Ascultări" : "Plays"}
               >
                 {formatNumber(entry.plays)}
+                {entry.playsAsOf && (
+                  <span class="as-of">
+                    {isRomanian ? "în" : "in"} {formatMonth(entry.playsAsOf)}
+                  </span>
+                )}
               </td>
               <td
                 class:list={[
@@ -195,7 +222,9 @@ for (let year = minYear; year <= maxYear; year += 1) {
                           </a>
                           <span>{version.albumName}</span>
                         </div>
-                        <strong>{formatNumber(version.plays)}</strong>
+                        {!entry.playsAsOf && (
+                          <strong>{formatNumber(version.plays)}</strong>
+                        )}
                       </li>
                     ))}
                   </ol>
@@ -265,7 +294,7 @@ for (let year = minYear; year <= maxYear; year += 1) {
       if (key === "versionCount") return Number(row.dataset.versionCount || 0);
       if (key === "recentPlaysPerDay")
         return Number(row.dataset.recentPlaysPerDay || -1);
-      if (key === "rank" || key === "year" || key === "plays") {
+      if (["rank", "year", "place", "plays"].includes(key)) {
         return Number(row.dataset[key] || 0);
       }
       return row.dataset[key] || "";
@@ -311,15 +340,9 @@ for (let year = minYear; year <= maxYear; year += 1) {
   .tool-header {
     display: flex;
     align-items: flex-start;
-    justify-content: space-between;
+    justify-content: flex-end;
     gap: 1rem;
     margin-bottom: 1rem;
-  }
-
-  .year-range {
-    margin: 0;
-    color: var(--muted-foreground);
-    font-size: 0.95rem;
   }
 
   .table-shell {
@@ -386,7 +409,7 @@ for (let year = minYear; year <= maxYear; year += 1) {
   }
 
   .table-shell.is-fullscreen table {
-    min-width: max(64rem, 100%);
+    min-width: max(68rem, 100%);
   }
 
   .table-shell.is-fullscreen thead th {
@@ -397,38 +420,42 @@ for (let year = minYear; year <= maxYear; year += 1) {
 
   table {
     width: 100%;
-    min-width: 64rem;
+    min-width: 68rem;
     table-layout: fixed;
     border-collapse: collapse;
     font-size: 0.95rem;
   }
 
   .col-rank {
-    width: 4rem;
+    width: 3.2rem;
   }
 
   .col-song {
-    width: 18%;
+    width: 17%;
   }
 
   .col-artist {
-    width: 24%;
+    width: auto;
   }
 
   .col-year {
-    width: 5.5rem;
+    width: 4.5rem;
+  }
+
+  .col-place {
+    width: 7.5rem;
   }
 
   .col-plays {
-    width: 9.5rem;
+    width: 8rem;
   }
 
   .col-recent {
-    width: 10rem;
+    width: 8.5rem;
   }
 
   .col-versions {
-    width: 11rem;
+    width: 8.5rem;
   }
 
   .col-spotify {
@@ -474,6 +501,13 @@ for (let year = minYear; year <= maxYear; year += 1) {
   .strong {
     color: var(--foreground);
     font-weight: 700;
+  }
+
+  .as-of {
+    display: block;
+    color: var(--muted-foreground);
+    font-size: 0.78rem;
+    font-weight: 400;
   }
 
   .positive {
