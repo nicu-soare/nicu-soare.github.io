@@ -31,11 +31,9 @@ const pathWithoutTrailingSlash =
 
 const currentPath = stripLocale(pathWithoutTrailingSlash, locale);
 const alternateLocale = locale === "ro" ? "en" : "ro";
-// Pages that exist only in Romanian: the switch goes to the English home page.
-const romanianOnlyPaths = ["/legislatie-vot-electronic"];
 const alternateHref = getRelativeLocaleUrl(
   alternateLocale,
-  romanianOnlyPaths.includes(currentPath) ? "" : currentPath.replace(/^\/+/, "")
+  currentPath.replace(/^\/+/, "")
 );
 
 const isActive = (path: string) => {
