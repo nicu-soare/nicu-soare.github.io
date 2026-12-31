@@ -83,7 +83,7 @@ npm run build
 - `src/content/posts/` articolele blogului.
 - `src/content/posts/ro/cercetari/` cercetările, afișate de `src/pages/cercetari/`.
 - `src/components/PostPage.astro` pagina unui articol, folosită de `/posts/` și `/cercetari/`.
-- `src/components/TableOfContents.astro` cuprinsul din stânga articolului (de la 3 secțiuni `##` în sus, pe ecrane de cel puțin 1280 px), cu secțiunea curentă evidențiată la scroll și subsecțiunile ei (`###`) desfășurate.
+- `src/components/TableOfContents.astro` cuprinsul din stânga articolului (de la 3 titluri `##` și `###` în sus, pe ecrane de cel puțin 1280 px), cu secțiunea curentă evidențiată la scroll și subsecțiunile ei (`###`) desfășurate.
 - `src/content/pages/` pagini de conținut, cum ar fi Despre.
 - `src/pages/index.astro` lista articolelor publicate.
 - `src/pages/posts/[...page].astro` lista paginată de articole.

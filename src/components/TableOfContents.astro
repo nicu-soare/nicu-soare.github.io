@@ -11,11 +11,12 @@ for (const heading of Astro.props.headings) {
   if (heading.depth === 2) sections.push({ heading, children: [] });
   if (heading.depth === 3) sections.at(-1)?.children.push(heading);
 }
+const count = sections.reduce((n, s) => n + 1 + s.children.length, 0);
 const t = useTranslations(Astro.currentLocale);
 ---
 
 {
-  sections.length >= 3 && (
+  count >= 3 && (
     <nav
       id="toc"
       aria-label={t.post.contents}
