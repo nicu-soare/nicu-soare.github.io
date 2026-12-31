@@ -19,6 +19,7 @@ export interface UIStrings {
     editPage: string;
     previousPost: string;
     nextPost: string;
+    contents: string;
   };
   pagination: {
     prev: string;

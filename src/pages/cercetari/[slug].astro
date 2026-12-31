@@ -1,0 +1,27 @@
+---
+import { getCollection } from "astro:content";
+import PostPage from "@/components/PostPage.astro";
+import { getPostSlug, isResearch } from "@/utils/getPostPaths";
+import { getSortedPosts } from "@/utils/getSortedPosts";
+
+export async function getStaticPaths() {
+  const entries = getSortedPosts(await getCollection("posts", isResearch));
+  const adjacent = (index: number) => {
+    const entry = entries[index];
+    return entry
+      ? { id: entry.id, title: entry.data.title, filePath: entry.filePath }
+      : null;
+  };
+
+  return entries.map((post, index) => ({
+    params: { slug: getPostSlug(post.id, post.filePath).split("/").pop() },
+    props: {
+      post,
+      prevPost: adjacent(index - 1),
+      nextPost: adjacent(index + 1),
+    },
+  }));
+}
+---
+
+<PostPage {...Astro.props} />

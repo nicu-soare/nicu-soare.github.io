@@ -3,6 +3,13 @@ import { BLOG_PATH } from "@/content.config";
 import { slugifyStr } from "./slugify";
 import config from "@/config";
 
+/** Romanian-only section: files in `posts/ro/cercetari/` live under `/cercetari/`. */
+const RESEARCH_DIR = "cercetari";
+
+export function isResearch(post: { filePath?: string }): boolean {
+  return post.filePath?.includes(`/${RESEARCH_DIR}/`) ?? false;
+}
+
 const supportedLocales = new Set(["ro", "en"]);
 
 function getPostPathSegments(filePath: string | undefined): string[] {
@@ -53,5 +60,9 @@ export function getPostUrl(
   filePath: string | undefined,
   locale: string | undefined = config.site.lang
 ): string {
-  return getRelativeLocaleUrl(locale, `posts/${getPostSlugPath(id, filePath)}`);
+  const path = getPostSlugPath(id, filePath);
+  return getRelativeLocaleUrl(
+    locale,
+    path.startsWith(`${RESEARCH_DIR}/`) ? path : `posts/${path}`
+  );
 }

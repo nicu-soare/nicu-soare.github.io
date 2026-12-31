@@ -1,0 +1,31 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Breadcrumb from "@/components/Breadcrumb.astro";
+import Main from "@/components/Main.astro";
+import Card from "@/components/Card.astro";
+import Footer from "@/components/Footer.astro";
+import { isResearch } from "@/utils/getPostPaths";
+import { getSortedPosts } from "@/utils/getSortedPosts";
+import config from "@/config";
+
+const entries = getSortedPosts(await getCollection("posts", isResearch));
+---
+
+<Layout title={`Cercetări | ${config.site.title}`}>
+  <Header />
+
+  <Breadcrumb />
+
+  <Main
+    pageTitle="Cercetări"
+    pageDesc="Subiecte care mă interesează, cercetate cu ajutorul AI."
+  >
+    <ul>
+      {entries.map(entry => <Card {...entry} />)}
+    </ul>
+  </Main>
+
+  <Footer />
+</Layout>

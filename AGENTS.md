@@ -54,6 +54,14 @@ npm run build
 
 4. Verifică în output că ruta articolului a fost generată.
 
+## Cercetări
+
+- Secțiunea `/cercetari/`: subiecte care îl interesează pe autor, cercetate cu ajutorul AI. Doar în română.
+- Fișierele stau în `src/content/posts/ro/cercetari/`, cu același frontmatter ca articolele. Apar pe prima pagină, în RSS, etichete și arhivă, dar nu și în lista „Articole”.
+- Se publică doar varianta finală, nu conversația cu AI-ul, adaptată pentru blog (fără emoji).
+- Înainte de publicare, verifică fiecare sursă citată de AI în textul original, corectează ce nu se susține și pune linkuri.
+- La fiecare studiu scrie statutul: „Publicat în *Revista*” sau „Document de lucru”.
+
 ## Editare Articol Existent
 
 - Păstrează frontmatter-ul valid.
@@ -73,6 +81,9 @@ npm run build
 ## Structură Proiect
 
 - `src/content/posts/` articolele blogului.
+- `src/content/posts/ro/cercetari/` cercetările, afișate de `src/pages/cercetari/`.
+- `src/components/PostPage.astro` pagina unui articol, folosită de `/posts/` și `/cercetari/`.
+- `src/components/TableOfContents.astro` cuprinsul din stânga articolului (de la 3 secțiuni `##` în sus, pe ecrane de cel puțin 1280 px), cu secțiunea curentă evidențiată la scroll și subsecțiunile ei (`###`) desfășurate.
 - `src/content/pages/` pagini de conținut, cum ar fi Despre.
 - `src/pages/index.astro` lista articolelor publicate.
 - `src/pages/posts/[...page].astro` lista paginată de articole.

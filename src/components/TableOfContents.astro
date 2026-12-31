@@ -1,0 +1,80 @@
+---
+import type { MarkdownHeading } from "astro";
+import { useTranslations } from "@/i18n";
+
+type Props = { headings: MarkdownHeading[] };
+
+// Group the h3 headings under their h2.
+const sections: { heading: MarkdownHeading; children: MarkdownHeading[] }[] =
+  [];
+for (const heading of Astro.props.headings) {
+  if (heading.depth === 2) sections.push({ heading, children: [] });
+  if (heading.depth === 3) sections.at(-1)?.children.push(heading);
+}
+const t = useTranslations(Astro.currentLocale);
+---
+
+{
+  sections.length >= 3 && (
+    <nav
+      id="toc"
+      aria-label={t.post.contents}
+      class="fixed top-32 right-[calc(50%+25.5rem)] hidden max-h-[calc(100vh-10rem)] w-44 overflow-y-auto xl:block"
+    >
+      <ul class="border-border border-s">
+        {sections.map(({ heading, children }) => (
+          <li class="[&:has([aria-current])>a]:text-sea [&:has([aria-current])>ul]:block">
+            <a
+              href={`#${heading.slug}`}
+              class="font-display text-muted-foreground hover:text-accent aria-[current]:border-accent -ms-px block border-s-2 border-transparent py-1.5 ps-3 text-sm leading-snug"
+            >
+              {heading.text}
+            </a>
+            {children.length > 0 && (
+              <ul class="hidden pb-1">
+                {children.map(({ slug, text }) => (
+                  <li>
+                    <a
+                      href={`#${slug}`}
+                      class="text-muted-foreground hover:text-accent aria-[current]:border-accent aria-[current]:text-foreground -ms-px block border-s-2 border-transparent py-1 ps-6 text-xs leading-snug"
+                    >
+                      {text}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}
+
+<script>
+  // Highlight the last section whose heading has passed the top of the screen.
+  function updateToc() {
+    const links = [...document.querySelectorAll<HTMLAnchorElement>("#toc a")];
+    if (links.length === 0) return;
+
+    const { scrollHeight } = document.documentElement;
+    const atBottom = window.innerHeight + window.scrollY >= scrollHeight - 2;
+    const current = atBottom
+      ? links.at(-1)
+      : links.findLast(link => {
+          const id = decodeURIComponent(link.hash.slice(1));
+          const heading = document.getElementById(id);
+          return heading && heading.getBoundingClientRect().top <= 140;
+        });
+
+    for (const link of links) {
+      if (link === current) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    }
+  }
+
+  document.addEventListener("scroll", updateToc, { passive: true });
+  window.addEventListener("resize", updateToc);
+  document.addEventListener("astro:page-load", updateToc);
+  updateToc();
+</script>

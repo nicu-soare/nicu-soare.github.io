@@ -21,6 +21,7 @@ export default {
     editPage: "Editează pagina",
     previousPost: "Articolul anterior",
     nextPost: "Articolul următor",
+    contents: "Cuprins",
   },
   pagination: {
     prev: "Anterior",
